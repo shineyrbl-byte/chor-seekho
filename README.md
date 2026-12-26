@@ -9,7 +9,7 @@ Sixty thieves with small brains come to rob your safe every night for ten nights
 ## How to play
 
 - Spend ₹500 on guards, dogs and traps, and tap the plan to place them. Tap one again to pick it up.
-- Press **Lights out** and watch. A guard looks round slowly, a dog sleeps and wakes, and a trap catches only the first thief to step on it.
+- Press **Lights out** and watch. A guard looks round slowly, a dog sleeps and wakes, and a trap catches anyone who steps right on it.
 - Each thief who gets out takes ₹30. Survive ten nights with money left.
 - The thieves practise against last night’s house, so the same plan stops working.
 
